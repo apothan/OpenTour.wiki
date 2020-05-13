@@ -9,12 +9,6 @@
 * **Method:**
 
   `POST`
-  
-*  **URL Params**
-
-   **Required:**
- 
-   `id=[integer]`
 
 * **Data Params**
 
