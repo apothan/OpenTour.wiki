@@ -37,7 +37,7 @@
 
 * **Sample Call:**
 
-  ```javascript
+  ```json
     $.ajax({
       url: "/users/1",
       dataType: "json",
